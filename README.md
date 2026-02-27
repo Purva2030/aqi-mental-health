@@ -153,35 +153,6 @@ Potential Applications:
 
 ---
 
-## 🛠 Installation & Setup
-
-Clone the repository:
-
-```bash
-git clone https://github.com/YOUR_USERNAME/airmind-analytics.git
-cd airmind-analytics
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Run development server:
-
-```bash
-npm run dev
-```
-
-Build for production:
-
-```bash
-npm run build
-```
-
----
-
 ## 🔮 Future Scope
 
 * Real-time AQI API integration
